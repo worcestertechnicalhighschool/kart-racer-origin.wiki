@@ -11,7 +11,9 @@ After this the timer is started and depending on how long the time was set, this
 During the cars spinout it will begin ot flash between transparent and visible. 
 This is done by taking all the children of Vehicle3D and looking for all MeshInstance3D's and turning them.
 If your Godot is set to compatability mode the flashing effect will not work due to transparency not being available.
+
 <img width="505" alt="image" src="https://github.com/user-attachments/assets/e168673b-2f26-48c2-97f8-a03a05666b0f">
 
+Reseting the values to normal after the timer ends.
 
 <img width="469" alt="image" src="https://github.com/user-attachments/assets/6c9b8bf4-6c83-4321-83ce-6eff401e4218">
