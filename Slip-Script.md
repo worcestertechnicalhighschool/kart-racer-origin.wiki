@@ -1,4 +1,4 @@
-_This script requires a **Area3D **,**CollisionShape3D**, and a **Timer**_
+_This script requires a **Area3D**, **CollisionShape3D**, and a **Timer**_
 
 When a Vehicle3D node comes into contact with the CollisionShape3D it goes through all the children of the Vehicle3D for any VehicleWheel3D. 
 The VehicleWheel3D's friction is reduced to zero and a torqe impulse is applied to force the car to spin. 
