@@ -80,7 +80,7 @@ You can now start working on the project.
 
 When you have finished making some edits on your files, you're going to want to save your changes, or commit them, to your repository so that they aren't scrapped by reverting due to future bugs. It is generally a good idea to commit your changes after important changes, such as a feature change or implementation, no matter how small they may be.
 
-To commit your changes, first of all, open your terminal and change your directory to your project folder. Then type in the following git commands.
+To commit your changes, first of all, open your terminal and change your directory to your project folder. Then type in the following git commands (one at a time).
 
 ```
 git add -A
@@ -119,3 +119,4 @@ Now, check your fork and make sure that your most recent commit message is being
 
 ## Pull Requests
 
+After pushing code to your fork, we want to merge the code with the main branch so that everybody on the team has access to the features you have just made. Making a pull request is possibly the easiest step of the entire process, however it is also the place where the most errors and debugging may be required. If all of the steps previously stated have been properly followed, then this step should go smoothly.
