@@ -28,14 +28,3 @@ The second member of Kart Racer, who, like Eduardo, is a senior, is Jayden Perry
 ## Ruchir Kafle (Programmer, Sophomore)
 
 The final member of Kart Racer is Ruchir Kafle, the only non-senior of the team. Along with Jayden, Ruchir is one of the Pit Crew's programmers. Ruchir's main role throughout the project's duration has been Wiki Manager & Assistant Car Mechanic. Following Jayden's lead in the effort to document, Ruchir has been working on creating an aesthetically pleasing wiki that is also practical. He has also been working on various obstacles and car mechanics, however hasn't played as active of a role as Jayden has. At the beginning of the project, he would make an effort to create a foundation car and camera mechanics. While unlikely, he may be joining Mass Academy in his Junior year.
-
-# Links & Sources
-
-## Links
-
-[Navigating the Wiki](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Navigating-the-Wiki)
-
-## Sources
-
-[Wikipedia page](https://en.wikipedia.org/wiki/Kart_racing_game)
-
