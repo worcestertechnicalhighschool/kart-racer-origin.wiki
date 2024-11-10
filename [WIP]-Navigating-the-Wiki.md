@@ -32,6 +32,6 @@ While not recommended, the pages tab is indeed a method of navigating the Wiki. 
 
 ## Table of Contents
 
-![image](https://github.com/user-attachments/assets/e4421b8a-c3b5-4dd6-8cc4-45141953baf6)
+![image](https://github.com/user-attachments/assets/37ee7a27-d21d-4f1a-a72e-087c4cc935bd)
 
-The second and final method of navigating the Wiki is through the Table of Contents. The Table of Contents is an ordered hierarchical list of links leading to the pages of the Wiki. This tab of the Wiki has been meticulously ordered in order to make sure that the user is easily able to navigate through the Wiki, knowing the proper order in which they should be reading through the Wiki.
+The second and final method of navigating the Wiki is through the Table of Contents. The Table of Contents is an ordered hierarchical list of links leading to the pages of the Wiki. This tab of the Wiki has been meticulously organized in order to make sure that the user is easily able to navigate through the Wiki, knowing the proper order in which they should be reading through the Wiki.
