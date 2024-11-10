@@ -26,12 +26,12 @@ Now that you have reached the Wiki, let's see how to actually navigate the Wiki.
 
 ## Pages Tab
 
-![image](https://github.com/user-attachments/assets/3d5d4ab0-e743-40c7-b141-4dc87ed3b035)
+<img alt="Pages Tab" src="https://github.com/user-attachments/assets/3d5d4ab0-e743-40c7-b141-4dc87ed3b035" width="300" height="600">
 
 While not recommended, the pages tab is indeed a method of navigating the Wiki. The pages tab display a large list of every single page that is in the Wiki, sorted in alphabetical order. Through this tab, you are also able to click on the arrows next to each page's link in order to see the various headings and subheadings. As this tab is sorted alphabetically, it does not display a proper hierarchy and reading order, so this method of navigating the Wiki may be difficult to use.
 
 ## Table of Contents
 
-![image](https://github.com/user-attachments/assets/37ee7a27-d21d-4f1a-a72e-087c4cc935bd = 300x600)
+<img alt="ToC" src="https://github.com/user-attachments/assets/37ee7a27-d21d-4f1a-a72e-087c4cc935bd" width="300" height="600">
 
 The second and final method of navigating the Wiki is through the Table of Contents. The Table of Contents is an ordered hierarchical list of links leading to the pages of the Wiki. This tab of the Wiki has been meticulously organized in order to make sure that the user is easily able to navigate through the Wiki, knowing the proper order in which they should be reading through the Wiki.
