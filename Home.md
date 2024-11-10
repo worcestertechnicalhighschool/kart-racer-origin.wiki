@@ -9,11 +9,11 @@ Kart Racer is a kart racing game, which is a subgenre of racing games. For more 
 
 Kart Racer implements a Worcester Technical High School (WTHS) theme in order to make the game original and unique to WTHS. This includes tons of unique mechanics and designs that have been ripped or derived from WTHS shops to connect students of these shops to the game.
 
-## What is the purpose of Kart Racer?
+## What is the Purpose of Kart Racer?
 
 Kart Racer's purpose is solely to be a fun game that will be implemented into the Tech Arcade at WTHS. With the addition of Kart Racer into the arcade, we hope that the arcade will flourish and draw students in whenever possible.
 
-# Who is making Kart Racer?
+# Who is Making Kart Racer?
 
 Kart Racer is a game being developed by the Pit Crew, a set of students from WTHS' Web Development and Programming Shop. At the moment, the Pit Crew consists of 3 members:
 
@@ -28,3 +28,14 @@ The second member of Kart Racer, who, like Eduardo, is a senior, is Jayden Perry
 ## Ruchir Kafle (Programmer, Sophomore)
 
 The final member of Kart Racer is Ruchir Kafle, the only non-senior of the team. Along with Jayden, Ruchir is one of the Pit Crew's programmers. Ruchir's main role throughout the project's duration has been Wiki Manager & Assistant Car Mechanic. Following Jayden's lead in the effort to document, Ruchir has been working on creating an aesthetically pleasing wiki that is also practical. He has also been working on various obstacles and car mechanics, however hasn't played as active of a role as Jayden has. At the beginning of the project, he would make an effort to create a foundation car and camera mechanics. While unlikely, he may be joining Mass Academy in his Junior year.
+
+# Links & Sources
+
+## Links
+
+[Navigating the Wiki](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Navigating-the-Wiki)
+
+## Sources
+
+[Wikipedia page](https://en.wikipedia.org/wiki/Kart_racing_game)
+
