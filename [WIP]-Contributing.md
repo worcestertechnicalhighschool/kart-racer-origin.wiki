@@ -42,3 +42,18 @@ If you haven't already created a fork of the project, you should see a screen li
 
 Make sure to name the fork a name that isn't the same as an existing repository you have, and then press "Create fork." The other options on the screen should not be touched unless explicitly stated by one of your seniors.
 
+Now you have your own fork of Kart Racer, which should look similar to this:
+
+![image](https://github.com/user-attachments/assets/2769b0d9-4e01-4843-b8ee-386e6c94048d)
+
+## Making Changes to your Fork
+
+Now that you have your own fork of the project, let's start making changes to your fork. First, press on the "Code" button at the right of the screen. You should see the following screen:
+
+![image](https://github.com/user-attachments/assets/5e7faa1b-cc39-40d6-8ecd-faf4fb64e769)
+
+Press on the copy url button to the right of the url. When it has been copied, open your terminal and type in the following command (replacing all [] with what is being asked for inside of them):
+
+```
+git clone [fork url]
+```
