@@ -4,15 +4,15 @@
 
 * [Home](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki)
 
-* [Navigating the Wiki](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Navigating-the-Wiki)
+* [[WIP] Navigating the Wiki](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Navigating-the-Wiki)
 
 ## Contributing
 
-* [Contributing](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Contributing)
-
-* [Writing Documentation](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Writing-Documentation)
-
 * [New Team Member Resources](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/New-Team-Member-Resources)
+
+* [[WIP] Contributing](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Contributing)
+
+* [[WIP] Writing Documentation](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Writing-Documentation)
 
 ## Scripts
 
@@ -20,4 +20,4 @@
 
 * [Slip Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Slip-Script)
 
-* [Drifting](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Drifting)
+* [[WIP] Drifting](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Drifting)
