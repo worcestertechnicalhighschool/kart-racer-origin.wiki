@@ -14,7 +14,7 @@
 
 and finally, `CameraTimer` is a `Timer`.
 
-# Summary of Logic
+# Overview
 
 This is the script that allows for the "boost pad" object to work. It includes applying a speed boost to the car upon its enter into the boost pad `Area3D` and applying a temporary change to the user's camera.
 
