@@ -16,9 +16,9 @@
 
 ## Scripts
 
-* Car Scripts
+1. Car Scripts
  - [[WIP] Drifting](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Drifting)
 
-* Obstacle Scripts
+2. Obstacle Scripts
  - [Boost Pad Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Boost-Pad-Script)
  - [Slip Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Slip-Script)
