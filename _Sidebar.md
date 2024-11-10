@@ -4,7 +4,7 @@
 
 * [Home](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki)
 
-* [Navigating the Wiki](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Navigating-the-Wiki)
+* [Navigating the Wiki](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Navigating-the-Wiki)
 
 ## Contributing
 
