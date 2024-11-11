@@ -12,7 +12,7 @@
 
 * [[WIP] Contributing](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Contributing)
 
-* [[WIP] Writing Documentation](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Writing-Documentation)
+* [Writing Documentation](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Writing-Documentation)
 
 ## Scripts
 
