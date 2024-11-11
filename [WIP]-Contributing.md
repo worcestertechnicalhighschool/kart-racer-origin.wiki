@@ -120,3 +120,5 @@ Now, check your fork and make sure that your most recent commit message is being
 ## Pull Requests
 
 After pushing code to your fork, we want to merge the code with the main branch so that everybody on the team has access to the features you have just made. Making a pull request is possibly the easiest step of the entire process, however it is also the place where the most errors and debugging may be required. If all of the steps previously stated have been properly followed, then this step should go smoothly.
+
+Once a pull request has been submitted and properly merged, if the feature is a large one, please document the changes made. To learn how to write documentation, please refer to [Writing Documentation](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Writing-Documentation).
