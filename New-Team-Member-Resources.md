@@ -6,7 +6,7 @@ You’ll want to first check if Godot is already installed on your machine. You 
 
 ### Go to https://godotengine.org/ and click ‘Download’
 
-![image](https://github.com/user-attachments/assets/bcc2ee59-553f-4c80-884c-e5a222e2a924)
+>> ![image](https://github.com/user-attachments/assets/bcc2ee59-553f-4c80-884c-e5a222e2a924)
 
 ### Download the latest version, make sure the machine version is correct
 
