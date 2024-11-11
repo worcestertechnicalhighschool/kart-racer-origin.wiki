@@ -14,7 +14,7 @@
 
 * [Writing Documentation](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Writing-Documentation)
 
-* [[WIP] Example Documentation Page](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Example-Documentation-Page)
+* [[WIP] Template Documentation Page](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Template-Documentation-Page)
 
 ## Scripts
 
