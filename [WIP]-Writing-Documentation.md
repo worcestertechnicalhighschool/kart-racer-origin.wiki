@@ -20,17 +20,17 @@ Before going into some of the specific Markdown commands, please understand Gith
 
 | Syntax | Description | Example |
 | :--- | :----: | ---: |
-| `\#` [Heading] | Creates a heading. | <h1>Heading</h1> |
-| `\##` [Heading] | Creates a tier 2 heading. | <h2>Heading</h2> |
-| `\###...` [Heading] | Creates a tier `n` heading, where n represents the amount of \#s. | <h3>Heading</h3> <br> <h4>Heading</h4> <br> <h5>Heading</h5> <br> <h6>Heading</h6> |
-| `\*` [Text] `\*` or `\_` [Text] `\_` | Italicizes text. | *Text* |
-| `\*\*` [Text] `\*\*` or `\_\_` [Text] `\_\_` | Bolds text. | **Text** |
+| `#` [Heading] | Creates a heading. | <h1>Heading</h1> |
+| `##` [Heading] | Creates a tier 2 heading. | <h2>Heading</h2> |
+| `###...` [Heading] | Creates a tier `n` heading, where n represents the amount of `#`s. | <h3>Heading</h3> <br> <h4>Heading</h4> <br> <h5>Heading</h5> <br> <h6>Heading</h6> |
+| `*` [Text] `*` or `_` [Text] `_` | Italicizes text. | *Text* |
+| `**` [Text] `**` or `__` [Text] `__` | Bolds text. | **Text** |
 | <code>\`</code> [Code] <code>\`</code> | "Highlights" code. | `Code` |
 | <code>\`\`\`</code> [Code] <code>\`\`\`</code> | Creates a code block. | Cannot effectively be shown in a table. |
 | `[[Link title]]([Link url])` | Creates a link. | [Link title](#display) |
 | `![[Image alt]]([Image url])` | Creates an image. | ![Image alt](https://github.com/user-attachments/assets/e61984ae-8fb5-4c86-b761-4a283d524c1e) |
-| `\*` [Item] or `\-` [Item] or `\+` [Item] | Creates an unordered list. | Can not effectively be shown in a table. |
-| `[2 spaces preceding]` `\*` [Item] or `\-` [Item] or `\+` [Item] | Creates an indented unordered list. | Can not effectively be shown in a table. |
+| `*` [Item] or `-` [Item] or `+` [Item] | Creates an unordered list. | Can not effectively be shown in a table. |
+| `[2 spaces preceding]` `*` [Item] or `-` [Item] or `+` [Item] | Creates an indented unordered list. | Can not effectively be shown in a table. |
 | `1.` or `2.` or `3.` or ... [Item] | Creates an ordered list. | Follows same rules as unordered lists' parent. |
 
 For the Markdown commands that were not effectively shown in the table, they have been listed below:
@@ -56,9 +56,30 @@ As stated previously, in Markdown you cannot achieve your full aesthetic potenti
 | `<img src="[Image url]" alt="[Image alt]" width="[px width]" height="[px height]">` | Creates uniquely scaled image. | <img src="https://github.com/user-attachments/assets/e61984ae-8fb5-4c86-b761-4a283d524c1e" alt="Image alt" width="200px" height="100px"> |
 | `<a name="[Anchor name]">` [Anchor title (optional)] `</a>` | Creates a custom anchor. | <a name="anchor"> Anchor title </a> |
 
+# Page Dissection
+
+Now that we know generally how to use Markdown and/or HTML, we need to learn how to actually create a Kart Racer Wiki Page properly. Creating a Kart Racer Wiki Page isn't as simple as just explaining briefly the node hierarchy of your object and it's code. Documentation must go much deeper than a brief summary, otherwise code designs may be hard to read or understand to people other than the person who wrote the code, or even to the person who wrote the code some time after they wrote the code.
+
+## Script Page
+
+For the script page, let's dissect the Boost Pad Script page.
+
+First of all, a script page starts off with an "Overview" heading. This heading gives the user a 2-3 sentence summary of the object and what its script does.
+
+![image](https://github.com/user-attachments/assets/0958573b-3910-42e9-941a-2ed0721c197f)
+
+Next, is the "Physical Body" heading. This heading shows the user the object's node hierarchy and briefly covers each node.
+
+
 # Links & Sources
 
-# Sources
+## Links
+
+[MD Guide](https://www.markdownguide.org/basic-syntax/)
+
+[Github Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+## Sources
 
 [MD Guide](https://www.markdownguide.org/basic-syntax/)
 
