@@ -6,7 +6,7 @@ This is the script that allows for the "boost pad" object to work. It includes a
 
 *This script requires an* `Area3D` *with a* `CollisionShape3D` *and a* `Timer`
 
-![image](https://github.com/user-attachments/assets/11ce09e7-e3df-4c33-b12e-7ce852e013ca)
+>> ![image](https://github.com/user-attachments/assets/11ce09e7-e3df-4c33-b12e-7ce852e013ca)
 
 `BoostPad` is a `StaticBody3D` and is the parent node,
 
@@ -23,7 +23,7 @@ and finally, `CameraTimer` is a `Timer`.
 ## Applying a Boost
 When a `VehicleBody3D` node enters a boost pad, specifically the Area3D of the boost pad, we do a few things. The first main thing done is the weighing of rotation degrees.
 
-![image](https://github.com/user-attachments/assets/a917c0c4-f652-43a7-a199-077c50d84f59)
+>> ![image](https://github.com/user-attachments/assets/a917c0c4-f652-43a7-a199-077c50d84f59)
 
 We weigh the `x` and `z` `rotation degrees` of the body in order to determine the dominant direction the car is facing. We will then apply a vector of 100 on that axis. The direction, positive or negative in that direction, is determined by taking the sign of the rotation degrees, which we then use to give the user an accurate boost in the given direction.
 
@@ -33,7 +33,7 @@ We weigh the `x` and `z` `rotation degrees` of the body in order to determine th
 
 After applying the car's boost, we want to then apply camera tweens to allow the user a better playthrough of the game. Camera tweens will allow for the camera's fov and its orientation to change in a smooth manner. 
 
-![image](https://github.com/user-attachments/assets/124b6f85-3429-4ed0-9b83-c823c269fd11)
+>> ![image](https://github.com/user-attachments/assets/124b6f85-3429-4ed0-9b83-c823c269fd11)
 
 
 As we are looking to change two properties, we need two separate tweens, one to change fov, one to change orientation. These two tweens are labeled `fov_out_tween` and `center_of_mass_rotation_tween` respectively.
@@ -44,6 +44,6 @@ The last part of this snippet of code starts our `CameraTimer`, which will run f
 
 ### End
 
-![image](https://github.com/user-attachments/assets/50468a6c-9508-4c7d-b695-a8273cde47af)
+>> ![image](https://github.com/user-attachments/assets/50468a6c-9508-4c7d-b695-a8273cde47af)
 
 As said previously, we must detect when the `CameraTimer` times out so that we can tween the camera's orientation back to it's former orientation. This is done through the `_on_camera_timer_timeout()` signal that was pre-coded by Godot. Using this, we find when the timer is finished, and simply create two tweens, `fov_in_tween` and `center_of_mass_reversion_tween`, to revert their `fov` and `rotation_degrees` properties respectively, back to their former values.
