@@ -36,23 +36,23 @@ The first step in contributing to a project is forking it. Forking a project is 
 
 Let's make a fork of Kart Racer now, so that you can start contributing to the project. First of all, navigate to the project and press on the "Fork" button.
 
-![image](https://github.com/user-attachments/assets/9970d1e6-c69f-4948-978f-9996dfed2eb7)
+>> ![image](https://github.com/user-attachments/assets/9970d1e6-c69f-4948-978f-9996dfed2eb7)
 
 If you haven't already created a fork of the project, you should see a screen like this:
 
-![image](https://github.com/user-attachments/assets/558c5b15-892d-4964-8db1-2537792bc4dc)
+>> ![image](https://github.com/user-attachments/assets/558c5b15-892d-4964-8db1-2537792bc4dc)
 
 Make sure to name the fork a name that isn't the same as an existing repository you have, and then press "Create fork." The other options on the screen should not be touched unless explicitly stated by one of your seniors.
 
 Now you have your own fork of Kart Racer, which should look similar to this:
 
-![image](https://github.com/user-attachments/assets/2769b0d9-4e01-4843-b8ee-386e6c94048d)
+>> ![image](https://github.com/user-attachments/assets/2769b0d9-4e01-4843-b8ee-386e6c94048d)
 
 ## Making Changes to your Fork
 
 Now that you have your own fork of the project, let's start making changes to your fork. First, press on the "Code" button at the right of the screen. You should see the following screen:
 
-![image](https://github.com/user-attachments/assets/5e7faa1b-cc39-40d6-8ecd-faf4fb64e769)
+>> ![image](https://github.com/user-attachments/assets/5e7faa1b-cc39-40d6-8ecd-faf4fb64e769)
 
 Press on the copy url button to the right of the url. When it has been copied, open your terminal and type in the following command (replacing all [] with what is being asked for inside of them):
 
@@ -68,11 +68,11 @@ git clone [fork url]
 
 Now you have made your repository on your local machine. If you look in the directory that you changed the terminal to, you should see your fork. Now open up Godot and press "Import."
 
-![image](https://github.com/user-attachments/assets/7a7f0543-65ce-4d4c-8de3-c17702859609)
+>> ![image](https://github.com/user-attachments/assets/7a7f0543-65ce-4d4c-8de3-c17702859609)
 
 Now select your newly cloned file.
 
-![image](https://github.com/user-attachments/assets/8456f370-1aec-4e75-aae6-9c3c49942e54)
+>> ![image](https://github.com/user-attachments/assets/8456f370-1aec-4e75-aae6-9c3c49942e54)
 
 You can now start working on the project.
 
