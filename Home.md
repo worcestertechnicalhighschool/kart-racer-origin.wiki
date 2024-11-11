@@ -25,14 +25,14 @@ The first and founding member of Kart Racer is Eduardo Cintron. Eduardo is the P
 
 The second member of Kart Racer, who, like Eduardo, is a senior, is Jayden Perry. Jayden is one of the Pit Crew's programmers. Throughout the project's lifespan, Jayden has been putting his blood, sweat, and tears into creating the drifting mechanics. Along the way, he has also been working on other mechanics, all of which revolving around the car and obstacles. As such, his main role can be denoted as Car Mechanic. In addition to being Car Mechanic, he also founded the project's Github Wiki. We hope he will stay on the team for some time, however he may soon be leaving for co-op.
 
-<img src="https://github.com/user-attachments/assets/cf30a126-3362-4ffd-85f0-5efae294ea32" alt="Jayden" width="728" height="678">
-<!--<img src="https://github.com/user-attachments/assets/34e1f392-5a96-435f-abc5-d5f533721e43" alt="Jayden" width="728" height="1568">-->
+>> <img src="https://github.com/user-attachments/assets/cf30a126-3362-4ffd-85f0-5efae294ea32" alt="Jayden" width="728" height="678">
+<!-- >> <img src="https://github.com/user-attachments/assets/34e1f392-5a96-435f-abc5-d5f533721e43" alt="Jayden" width="728" height="1568">-->
 
 ## Ruchir Kafle (Programmer, Sophomore)
 
 The final member of Kart Racer is Ruchir Kafle, the only non-senior of the team. Along with Jayden, Ruchir is one of the Pit Crew's programmers. Ruchir's main role throughout the project's duration has been Wiki Manager & Assistant Car Mechanic. Following Jayden's lead in the effort to document, Ruchir has been working on creating an aesthetically pleasing wiki that is also practical. He has also been working on various obstacles and car mechanics, however hasn't played as active of a role as Jayden has. At the beginning of the project, he would make an effort to create a foundation car and camera mechanics. While unlikely, he may be joining Mass Academy in his Junior year.
 
-<img src="https://github.com/user-attachments/assets/157a560f-038c-4b2f-b52a-6032c6ddbc9e" alt="Ruchir" width="728" height="970">
+>> <img src="https://github.com/user-attachments/assets/157a560f-038c-4b2f-b52a-6032c6ddbc9e" alt="Ruchir" width="728" height="970">
 
 # Links & Sources
 
