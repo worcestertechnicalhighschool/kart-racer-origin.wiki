@@ -14,11 +14,17 @@
 
 * [Writing Documentation](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Writing-Documentation)
 
+* [Example Documentation Page](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Example-Documentation-Page)
+
 ## Scripts
 
 * [Car Scripts](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Car-Scripts)
-   - [[WIP] Drifting](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Drifting)
+  - [[WIP] Drifting](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Drifting)
 
 * [Obstacle Scripts](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Obstacle-Scripts)
-   - [Boost Pad Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Boost-Pad-Script)
-   - [Slip Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Slip-Script)
+  - [Boost Pad Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Boost-Pad-Script)
+  - [Slip Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Slip-Script)
+
+* [UI Scripts](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/UI-Scripts)
+  - [[WIP] Home Screen Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Home-Screen-Script)
+  - [[WIP] Pause Menu Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Pause-Menu-Script)
