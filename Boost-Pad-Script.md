@@ -1,3 +1,7 @@
+# Overview
+
+This is the script that allows for the "boost pad" object to work. It includes applying a speed boost to the car upon its enter into the boost pad's `Area3D` and applying a temporary change to the user's camera.
+
 # Physical Body
 
 *This script requires an* `Area3D` *with a* `CollisionShape3D` *and a* `Timer`
@@ -13,10 +17,6 @@
 `CollisionShape3D` is a `CollisionShape3D` and defines the area of its `Area3D` parent,
 
 and finally, `CameraTimer` is a `Timer`.
-
-# Overview
-
-This is the script that allows for the "boost pad" object to work. It includes applying a speed boost to the car upon its enter into the boost pad `Area3D` and applying a temporary change to the user's camera.
 
 # In Depth Analysis of Logic
 
