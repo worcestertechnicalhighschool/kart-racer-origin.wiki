@@ -64,12 +64,19 @@ Now that we know generally how to use Markdown and/or HTML, we need to learn how
 
 For the script page, let's dissect the Boost Pad Script page.
 
+![image](https://github.com/user-attachments/assets/708b19e4-6c0c-4f7a-a53b-ce48c8e06080)
+
 First of all, a script page starts off with an "Overview" heading. This heading gives the user a 2-3 sentence summary of the object and what its script does.
 
 ![image](https://github.com/user-attachments/assets/0958573b-3910-42e9-941a-2ed0721c197f)
 
-Next, is the "Physical Body" heading. This heading shows the user the object's node hierarchy and briefly covers each node.
+Next, is the "Physical Body" heading. This heading shows the user an image of the object's node hierarchy and briefly covers the purpose each node serves.
 
+![image](https://github.com/user-attachments/assets/73c69b9a-9674-4bd7-a2ca-2a49a07736fd)
+
+Finally, is the "In Depth Analysis of Logic" heading. This heading, as one can infer, delves deep into the code. In this section, the code will be thoroughly analyzed and broken down into digestible sections in order to maximize user comprehension. Additionally, this section will be broken up into multiple smaller subsections to ensure good organization for user convenience and satisfaction.
+
+![image](https://github.com/user-attachments/assets/fe62d5da-d108-4158-98a5-e16289d92aeb)
 
 # Links & Sources
 
