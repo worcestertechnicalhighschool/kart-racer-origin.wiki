@@ -19,7 +19,7 @@ Kart Racer is a game being developed by the Pit Crew, a set of students from WTH
 
 ## Eduardo Cintron (Team Lead, Senior)
 
-The first and founding member of Kart Racer is Eduardo Cintron. Eduardo is the Pit Crew's Team Lead and has been valiantly leading the team in the creation of the game. Other than being Team Lead, Eduardo's main role on the team has been the user interface (UI) & user experience (UX) Designer. Over the time that the Pit Crew has been working on Kart Racer, Eduardo has led the way in creating the UI, the tracks, and making sure the user is able to properly and comfortably interact with the game.
+Hi everyone, my name is Eduardo Cintron and I am the Team Lead/Manager of the Kart-Racer project! I came up with the idea of a kart racing game on the arcade kind of on a whim, but the idea was very popular with other people in Web. Dev., so here we are! Over the time of the games' development, I've mostly been working on the UI elements and Track Designs of the game, while my 2 co-workers deal with most of the programming, but that doesn't mean I don't know how to program! Just not as great as the other two (heh heh...). As the year goes by and the project continues development, I hope that Kart-Racer can be the best it can be for both the Tech Arcade, but also for our fellow students to play as well! _(Eduardo)_
 
 ## Jayden Perry (Programmer, Senior)
 
