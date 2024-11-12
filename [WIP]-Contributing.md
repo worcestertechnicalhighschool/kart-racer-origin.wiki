@@ -10,6 +10,8 @@ The Kart Racer project runs off of 3 essential pieces of software, Godot, Git, a
 
 Git and Github are 2 of the most important tools that we, along with so many other developer, must use on a daily basis. Unfortunately, Git and Github aren't too beginner friendly, where pretty much everything that can go wrong, goes wrong. That's why it is ESSENTIAL that before you start working on the project, you make sure that you absolutely understand everything on this page, and take all the precautions listed.
 
+   (Believe me, things WILL go wrong when using these two together. -Eduardo)
+
 ## Git
 
 Git is a version control software. This means that when Git is used in a project, one is able to access and utilize a history of all of their changes to their project. If used correctly, Git can allow a developer to restore past versions of their code, merge code from separate parts of their project, and much more. This is extremely useful as often, developers make project-breaking mistakes and find that their best option is to simply revert their project to how it was before the mistake had been made.
