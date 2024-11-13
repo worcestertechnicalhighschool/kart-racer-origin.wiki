@@ -11,7 +11,7 @@ Kart Racer implements a Worcester Technical High School (WTHS) theme in order to
 
 ## What is the Purpose of Kart Racer?
 
-The Eagle Bucks are a VERY rare resource that veru few students are able to obtain, and the reward(s) they can get for having these bucks is... underwhelming to say the least. We plan for the Tech Arcade to use Eagle Bucks (like quarters in actual arcade machines) to allow students to play games made by fellow students, but to also give Eagle Bucks an actual usage.
+The Eagle Bucks are a VERY rare resource that very few students are able to obtain, and the reward(s) they can get for having these bucks is... underwhelming to say the least. We plan for the Tech Arcade to use Eagle Bucks (like quarters in actual arcade machines) to allow students to play games made by fellow students, but to also give Eagle Bucks an actual usage.
 Kart Racer specifically is the most ambitious project of them, being the only project that's in 3d.
 # Who is Making Kart Racer?
 
