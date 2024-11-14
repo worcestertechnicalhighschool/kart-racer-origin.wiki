@@ -1,5 +1,10 @@
+# Over View 
+This script cause the player to spin out upon colliding with it
+
+# Script Requirements
 _This script requires a **Area3D**, **CollisionShape3D**, and a **Timer**_
 
+# Analysis
 When a Vehicle3D node comes into contact with the CollisionShape3D it goes through all the children of the Vehicle3D for any VehicleWheel3D. 
 The VehicleWheel3D's friction is reduced to zero and a torqe impulse is applied to force the car to spin. 
 Then the cars x and y velocity is divided by 5 to keep a bit of foward momentum to make the slip effect look better.
