@@ -2,7 +2,7 @@
 
 The lap system works off a checkpoint scene when you go through all the checkpoints it will update the laps. These are also used to determine where the player will respawn.
 
-# IMPOTANT
+# IMPORTANT
 
 The alignment of the checkpoint is important because the car will respawn at 0,2,0 relative to the checkpoint. There is a mesh to help with the orientation but if there is a issue with it that may be the issue.
 
