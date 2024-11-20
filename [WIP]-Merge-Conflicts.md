@@ -1,1 +1,3 @@
-WIP
+# Track Scene Issues
+
+Many merge conflict may come from edits to the scene by adding, removing, or moving a node this can cause a merge conflict. This issue can be fixed by making a .gitignore for the scene os then you may have your local for testing without messing with another person scene. When you have made a change you want to make permanent just remove the .gitignore. Another tactic is to have just one person that can edit the scene out of your group and everyone else would have ot make there changes through them this is a bit more tedious but will be a sure way to prevent these merge conflicts.
