@@ -8,7 +8,7 @@ Each menu is primarily made in a Control scene, which is where your standard Con
 
 Here in title_screen.tscn, we have **4 Buttons**, a **Label** for both the title and build date, and **2 Sprite2d's** for the flags and the Battle Cat Car. These elements work together, alongside some script, to make a functional menu.
 
-<img width="973" alt="Screenshot 2024-12-02 at 7 43 06 AM" src="https://github.com/user-attachments/assets/fa806529-1d3a-4abe-a453-dce3ea02cd6e">
+![Screenshot 2024-12-02 at 7 43 06 AM](https://github.com/user-attachments/assets/3b401bd2-cb4a-491c-8641-a837acd1f8df)
 
 Speaking of the script...
 
