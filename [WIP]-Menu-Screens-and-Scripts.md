@@ -4,7 +4,7 @@ The menus are a collection of Control scenes that allow the player to move aroun
 
 ## In the Control Scene
 
-Each menu is primarily made in a Control scene, which is where your standard **Button** and **ColorRect** nodes are. Kart-Racer uses several Control scenes to manage its menu system.
+Each menu is primarily made in a Control scene, which is where your standard Control nodes are, like **Buttons** and **ColorRect**. Kart-Racer uses several Control scenes to manage its menu system.
 
 Here in title_screen.tscn, we have **4 Buttons**, a **Label** for both the title and build date, and **2 Sprite2d's** for the flags and the Battle Cat Car. These elements work together, alongside some script, to make a functional menu.
 
