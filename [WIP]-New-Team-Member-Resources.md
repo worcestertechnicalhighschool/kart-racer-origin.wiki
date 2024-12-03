@@ -37,3 +37,4 @@ Of course, to be able to contribute to the project, you'll need to know what you
 >Understanding how vehicles work in Godot is vital to Kart-Racer, you know, since it's kinda the whole point of the project… Don't underestimate this video, it's a bit more complex than you think!
 
 # Contributing to the Project
+Now that you have some ground to stand on, you're ready to start adding to Kart-Racer! [See the Contributing Page to continue.](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Contributing)
