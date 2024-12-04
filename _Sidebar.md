@@ -8,7 +8,7 @@
 
 ## Contributing
 
-* [New Team Member Resources](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/New-Team-Member-Resources)
+* [[WIP] New Team Member Resources](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-New-Team-Member-Resources)
 
 * [[WIP] Contributing](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Contributing)
 
