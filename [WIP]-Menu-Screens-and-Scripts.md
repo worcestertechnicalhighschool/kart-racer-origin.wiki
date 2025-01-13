@@ -14,10 +14,11 @@ Speaking of the script...
 
 ## Inside the Scripts
 
-<img width="1123" alt="Screenshot 2024-12-02 at 8 06 09 AM" src="https://github.com/user-attachments/assets/fc2e202b-5f86-43d5-a038-9957bbfcdb69">
+![image](https://github.com/user-attachments/assets/81e6e9c8-32b3-45e6-8d18-db2f3e68bf0c)
 
-Despite there being pretty much nothing in this script, line 5-6 is very important for how these menus work. The _Single Player Button_ has a signal that connects from it to the script (These can be seen with a little _wifi signal_ on the right side of the node), which is attached to the TitleScreen main node, which is shown here:
+
+This is the code for the Title Screen. The _Single Player Button_ has a signal that connects from it to the script (These can be seen with a little _wifi signal_ on the right side of the node), which is attached to the TitleScreen main node, which is shown here:
 
 <img width="276" alt="Screenshot 2024-12-02 at 8 09 04 AM" src="https://github.com/user-attachments/assets/6b44152e-0d51-45b5-8f08-d2779c466f01">
 
-(Don't mind the FadeIn node, it'll be worked on later!)
+When the **Single Player, Controls, or Quit Buttons** are pressed, the code_ get_tree().change_scene_to_file("")_ is used to change the current file scene to whatever is in the quotations.
