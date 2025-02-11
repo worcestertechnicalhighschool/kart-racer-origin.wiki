@@ -18,6 +18,8 @@
 
 ## Scripts
 
+* [[WIP] Common Functions & Methods](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Common-Functions-&-Methods)
+
 * [Car Scripts](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Car-Scripts)
   - [[WIP] Drifting](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Drifting)
 
