@@ -1,3 +1,1 @@
-Want to become a member of the Pit Crew?
-
-While the Pit Crew is currently not accepting new members, we may be soon!
+_The Pit Crew_ and in extension _Skyline Drivers_ is not associated with any larger corporation or organization, and is solely for producing a game for the enjoyment of Worcester Tech students.
