@@ -1,6 +1,6 @@
 # Overview
 
-This page serves to teach you how to write documentation on Github Wikis for any Kart Racer features you have recently implemented and merged. After reading this page, you should be able to write documentation of your own.
+This page serves to teach you how to write documentation on Github Wikis for any Skyline Drivers features you have recently implemented and merged. After reading this page, you should be able to write documentation of your own.
 
 # Why Write Documentation?
 
