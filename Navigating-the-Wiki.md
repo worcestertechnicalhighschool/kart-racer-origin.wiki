@@ -1,10 +1,10 @@
 # Overview
 
-This page aims to show you the ropes of how to navigate the Kart Racer Wiki. Once you have read this page, you will be able to flawlessly navigate the Wiki in order to find whatever information you need, without having to look through every single page.
+This page aims to show you the ropes of how to navigate the Skyline Drivers Wiki. Once you have read this page, you will be able to flawlessly navigate the Wiki in order to find whatever information you need, without having to look through every single page.
 
 # Navigating to the Project & Wiki
 
-Before going over how you can navigate the Wiki, you should first understand how to navigate from the Github home page to the actual project. Not knowing how to get to the project may lead to confusion, frustration, and a waste of time overall.
+Before going over how you can navigate the Wiki, you should first understand how to navigate from the GitHub home page to the actual project. Not knowing how to get to the project may lead to confusion, frustration, and a waste of time overall.
 
 >> ![image](https://github.com/user-attachments/assets/f4d03437-263d-40f0-970f-9836ab02756f)
 
