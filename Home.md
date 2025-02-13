@@ -9,7 +9,7 @@ Skyline Drivers is a kart racing game, which is a subgenre of racing games. For 
 
 Kart Racer implements a Worcester Technical High School (WTHS) theme in order to make the game original and unique to WTHS. This includes tons of unique mechanics and designs that have been ripped or derived from WTHS shops to connect students of these shops to the game.
 
-The game takes heavy inspiration from games like the _Mario Kart_ franchise, and _Dr. Robotnik's Ring Racers._
+The game takes heavy inspiration from games like _Mario Kart DS_, and _Sonic Robot Blast 2 Kart._
 
 ## What is the Purpose of Skyline Drivers?
 
