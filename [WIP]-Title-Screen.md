@@ -17,6 +17,6 @@ Speaking of the script...
 
 This is the code for the Title Screen. The _Single Player Button_ has a signal that connects from it to the script (These can be seen with a little _wifi signal_ on the right side of the node), which is attached to the TitleScreen main node, which is shown here:
 
+![image](https://github.com/user-attachments/assets/a11db4e8-cae3-4c79-84d4-8b5f1bf392eb) 
 
-
-When the **Single Player, Controls, or Quit Buttons** are pressed, the code_ get_tree().change_scene_to_file("")_ is used to change the current file scene to whatever is in the quotations.
+Each of the nodes with the wifi-signal are interacting with the main script of the scene, which happens to be title_screen.gd! When the **Single Player, Controls, or Quit Buttons** are pressed, the code_ get_tree().change_scene_to_file("")_ is used to change the current file scene to whatever is in the quotations.
