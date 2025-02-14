@@ -27,6 +27,6 @@
   - [Boost Pad Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Boost-Pad-Script)
   - [Slip Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/Slip-Script)
 
-* [UI Scripts](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/UI-Scripts)
+* [UI](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/UI)
   - [[WIP] Title Screen](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Title-Screen)
   - [[WIP] Pause Menu Script](https://github.com/worcestertechnicalhighschool/kart-racer-origin/wiki/%5BWIP%5D-Pause-Menu-Script(s))
