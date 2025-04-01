@@ -6,7 +6,7 @@ The Title Screen is the first thing the player sees when entering the game. As s
 
 Here in title_screen.tscn, we have **4 Buttons**, a **Label** for both the title and build date, and **2 TextureRects** for the flags and the Battle Cat Car. These elements work together, alongside some script, to make a functional title screen.
 
-![skylinedrivers_titlescreen](https://github.com/user-attachments/assets/e2d23589-8272-42bf-b1d1-9078f1c5e771)
+![updatedtitlescreen](https://github.com/user-attachments/assets/647110be-23e3-48a5-9427-282938ffc978)
 
 Speaking of the script...
 
